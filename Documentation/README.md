@@ -8,7 +8,9 @@ PLC Platform: Siemens S7-300, CPU 315-2 DP
 Simulation: S7-PLCSIM V5.4 SP8
 Programming Language: Ladder Diagram (LAD)
 Project Version: 1.1
+
 Author: Owolabi Success
+
 Discipline: Electrical and Electronics Engineering
 
 
